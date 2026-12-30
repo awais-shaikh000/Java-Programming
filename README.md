@@ -1,10 +1,10 @@
-# Java Programming ☕
+# Java Programming 
 
 Hi! I'm Awais, a Computer Engineering student learning Java and exploring Data Structures & Algorithms.
 
 This repository contains my Java practice programs, DSA solutions, LeetCode problems and college experiments. I'm using it to track my progress and improve my programming skills.
 
-## 📚 Topics Covered
+## Topics Covered
 
 - Java Fundamentals
 - Object-Oriented Programming (OOP)
@@ -15,14 +15,14 @@ This repository contains my Java practice programs, DSA solutions, LeetCode prob
 - Binary Trees
 - LeetCode Problems
 
-## 🎯 Current Goals
+## Current Goals
 
 - Improve problem-solving skills.
 - Strengthen DSA fundamentals.
 - Practise coding consistently.
 - Build real-world Java projects.
 
-## 🚀 What's Next?
+## What's Next?
 
 Continuing to learn, practise and build new things. This repository will grow along with my programming journey.
 
